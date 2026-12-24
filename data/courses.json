@@ -1,0 +1,45 @@
+[
+  {
+    "id": "6c07c131-6dca-42fe-b3a7-cdccd634a0d6",
+    "title": "JavaScript Basics",
+    "instructor": "Kassymov Daniyar",
+    "level": "beginner",
+    "credits": 5,
+    "createdAt": "2026-12-17T17:18:55.677Z",
+    "updatedAt": "2026-12-17T17:18:55.677Z"
+  },
+  {
+    "id": "c3af27c9-3df8-49c1-9980-1ff769780803",
+    "title": "Database Basics",
+    "instructor": "Kassymov Daniyar",
+    "level": "beginner",
+    "credits": 5,
+    "createdAt": "2026-12-17T17:18:55.677Z",
+    "updatedAt": "2026-12-17T17:18:55.677Z"
+  },
+  {
+    "id": "514726c4-3581-4866-863b-2ad7ea2ee1aa",
+    "title": "Networking",
+    "instructor": "Kassymov Daniyar",
+    "level": "intermediate",
+    "credits": 4,
+    "createdAt": "2026-12-17T17:18:55.677Z",
+    "updatedAt": "2026-12-17T17:18:55.677Z"
+  },
+  {
+    "id": "32f53e13-1a7c-4afe-b57b-286c7f16d5f1",
+    "title": "Algorithms",
+    "level": "advanced",
+    "credits": 6,
+    "createdAt": "2026-12-17T17:18:55.677Z",
+    "updatedAt": "2026-12-17T17:18:55.677Z"
+  },
+  {
+    "id": "a16fe67d-9857-4403-be1f-a9b09c313fda",
+    "title": "Web APIs",
+    "level": "intermediate",
+    "credits": 5,
+    "createdAt": "2026-12-17T17:18:55.677Z",
+    "updatedAt": "2026-12-17T17:18:55.677Z"
+  }
+]
