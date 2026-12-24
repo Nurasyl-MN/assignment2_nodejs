@@ -1,0 +1,17 @@
+{
+  "name": "assignment2-mazhit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Courses REST API with Express 5 and MVC",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
